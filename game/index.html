@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Floodlight Five — a five-a-side football game shot like a television broadcast: side-on camera, floodlights, crowd, ad boards and a live score bug.">
+<meta name="theme-color" content="#05070d">
+<title>Floodlight Five — Broadcast Five-a-Side</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #05070d; min-height: 100%; overscroll-behavior: none; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(100vw, 177.78vh);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    background: #0a1428;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<noscript>Floodlight Five needs JavaScript — the match is simulated live in your browser.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
